@@ -53,7 +53,8 @@ Run **Synthesize_from_set1** to get random samples by learning from set1
 
 Run **Synthesize_from_set2and3** to get random samples by learning from set2 and set3
 
-**Synthesized 4D tree from set2**
+**Synthesized 4D tree**
+
 ![](sample1_from_set2.gif)
 
 If this repository is useful for your research and you use it, please cite.
@@ -64,7 +65,7 @@ If this repository is useful for your research and you use it, please cite.
     <pre><code>@article{,
   author    = {Tahmina Khanam, Hamid Laga, Mohammed Bennamoun, Guanjin Wang, Ferdous Sohel, Farid Boussaid, Guan Wang, and Anuj Srivastava},
   title     = {A Riemannian Framework for the Elastic  Analysis  of the Spatiotemporal Variability in the Shape and Structure of Tree-like 4D Objects},
-  journal   = {},
+  journal   = {TPAMI},
   year      = {},
 }</code></pre>
   </div>
