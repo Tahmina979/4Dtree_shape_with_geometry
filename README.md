@@ -16,12 +16,6 @@ Run **Visualize_geometry.m**  to visualize the geometry of a 4D tree model.
 
 **Step 2: Spatio-temporal registration**
 
-**Before spatial registration**
-![Before spatial registration](sample1.gif) 
-
-**After spatial registration**
-![After spatial registration](sample1_after_reg.gif)
-
 We have performed the spatial registration within each sequence first. Then, set up spatial correspondence across 4D sequences. Finally, we align 4D sequences onto other sequences temporally,
 
 Run **Spatio_temporal_registration_between_two.m** to visualize the output of spatiotemporal registration between two 4D sequences at the skeleton level, where the color code represents the correspondences. 
