@@ -56,11 +56,14 @@ If this repository is useful for your research and you use it, please cite.
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@article{,
-  author    = {Tahmina Khanam, Hamid Laga, Mohammed Bennamoun, Guanjin Wang, Ferdous Sohel, Farid Boussaid, Guan Wang, and Anuj Srivastava},
-  title     = {A Riemannian Framework for the Elastic  Analysis  of the Spatiotemporal Variability in the Shape and Structure of Tree-like 4D Objects},
-  journal   = {TPAMI},
-  year      = {},
-}</code></pre>
+    <pre><code>@ARTICLE{Khanam2026,
+  author={Khanam, Tahmina and Laga, Hamid and Bennamoun, Mohammed and Wang, Guanjin and Sohel, Ferdous and Boussaid, Farid and Wang, Guan and Srivastava, Anuj},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
+  title={A Riemannian Framework for the Elastic Analysis of the Spatiotemporal Variability in the Shape and Structure of Tree-Like 4D Objects}, 
+  year={2026},
+  volume={48},
+  number={11},
+  pages={15632-15647},
+  doi={10.1109/TPAMI.2026.3726133}}</code></pre>
   </div>
 </section>
